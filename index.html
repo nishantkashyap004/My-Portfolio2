@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="" />
+    <meta name="" content="width=device-width, initial-scale=1.0" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link href="style.css">
+    <script src="project.js"></script>
+</head>
+
+<body>
+
+    <!-- ──────────── SIDEBAR ──────────── -->
+    <aside class="sidebar">
+        <div class="avatar-wrap">
+            <div class="avatar-ring">
+                <div class="avatar-placeholder" id="avatarPreview">AK</div>
+            </div>
+            <label class="upload-label" for="avatarInput" title="Photo upload karein">
+                <i class="ti ti-camera" aria-hidden="true" style="font-size:13px;color:#040A16;"></i>
+            </label>
+            <input type="file" id="avatarInput" accept="image/*" />
+        </div>
+
+        <div class="sidebar-name">Nishant Kashyap</div>
+        <div class="sidebar-role">Full-Stack Developer</div>
+        <div class="sidebar-divider"></div>
+
+        <div class="info-row"><i class="ti ti-map-pin" aria-hidden="true"></i> Meerut, Uttar pradesh</div>
+        <div class="info-row"><i class="ti ti-mail" aria-hidden="true"></i> nishantkashyanrajput14@gamil.com</div>
+        <div class="info-row"><i class="ti ti-phone" aria-hidden="true"></i> +91 ***** *****</div>
+        <div class="info-row"><i class="ti ti-briefcase" aria-hidden="true"></i> Open to Work</div>
+
+        <div class="skills-title">Tech Stack</div>
+        <div class="tags">
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Docker</span>
+        </div>
+
+        <div class="socials">
+            <a class="social-btn" href="#" title="GitHub"><i class="ti ti-brand-github" aria-hidden="true"></i></a>
+            <a class="social-btn" href="#" title="LinkedIn"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a>
+            <a class="social-btn" href="#" title="Twitter"><i class="ti ti-brand-twitter" aria-hidden="true"></i></a>
+            <a class="social-btn" href="#" title="Download CV"><i class="ti ti-download" aria-hidden="true"></i></a>
+        </div>
+    </aside>
+
+    <!-- ──────────── MAIN ──────────── -->
+    <div class="main">
+        <!-- NAV -->
+        <nav class="topnav" role="navigation" aria-label="Main navigation">
+            <button class="nav-btn active" onclick="showSection('home',this)">Home</button>
+            <button class="nav-btn" onclick="showSection('about',this)">About</button>
+            <button class="nav-btn" onclick="showSection('projects',this)">Projects</button>
+            <button class="nav-btn" onclick="showSection('contact',this)">Contact</button>
+        </nav>
+
+        <!-- ── HOME ── -->
+        <section class="section active" id="home" aria-label="Home">
+            <p class="hero-eyebrow">Welcome to my portfolio</p>
+            <h1 class="hero-heading">
+                Hi, I'm <span>Nishant Kashyap</span><br>
+                <span id="typeTarget" class="type-cursor"></span>
+            </h1>
+            <p class="hero-sub">
+                I build scalable web applications with clean code and user-first design.
+                Passionate about turning complex problems into elegant digital solutions.
+            </p>
+            <div class="hero-btns">
+                <button class="btn-primary"
+                    onclick="showSection('projects',document.querySelectorAll('.nav-btn')[2])">View My Work</button>
+                <button class="btn-outline"
+                    onclick="showSection('contact',document.querySelectorAll('.nav-btn')[3])">Get In Touch</button>
+            </div>
+            <div class="stats-row">
+                <div class="stat-card">
+                    <div class="stat-num">1+</div>
+                    <div class="stat-lbl">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">28</div>
+                    <div class="stat-lbl">Projects Done</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">15</div>
+                    <div class="stat-lbl">Happy Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">6</div>
+                    <div class="stat-lbl">Technologies</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── ABOUT ── -->
+        <section class="section" id="about" aria-label="About me">
+            <h2 class="section-heading">About <span>Me</span></h2>
+            <div class="underline-bar"></div>
+            <p style="font-size:.9rem;color:var(--text-muted);max-width:580px;line-height:1.8;margin-bottom:1.4rem;">
+                I'm a Full-Stack Developer with a love for clean architecture and intuitive user experiences.
+                I specialise in the MERN stack and cloud-native deployments — always learning, always shipping.
+            </p>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-title">Education</div>
+                    <div class="about-card-val">B.Tech Computer Science<br><span
+                            style="color:var(--text-muted);font-size:.8rem;">Delhi University, 2021</span></div>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-title">Languages</div>
+                    <div class="about-card-val">Hindi (Native)<br>English (Professional)</div>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-title">Interests</div>
+                    <div class="about-card-val">Open Source · AI / ML<br>Hiking · Photography</div>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-title">Availability</div>
+                    <div class="about-card-val">Freelance & Full-time<br><span
+                            style="color:var(--cyan);font-size:.8rem;">● Available Now</span></div>
+                </div>
+            </div>
+
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:.95rem;font-weight:600;margin:1.8rem 0 .8rem;">
+                Work Experience</h3>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div style="position:relative;">
+                        <div class="tl-dot"></div>
+                        <div class="tl-line"></div>
+                    </div>
+                    <div>
+                        <div class="tl-year">2022 – Present</div>
+                        <div class="tl-role">Senior Frontend Developer</div>
+                        <div class="tl-place">TechCorp India Pvt. Ltd.</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div style="position:relative;">
+                        <div class="tl-dot"></div>
+                        <div class="tl-line"></div>
+                    </div>
+                    <div>
+                        <div class="tl-year">2021 – 2022</div>
+                        <div class="tl-role">Full-Stack Developer</div>
+                        <div class="tl-place">Startup XYZ · Remote</div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div>
+                        <div class="tl-dot"></div>
+                    </div>
+                    <div>
+                        <div class="tl-year">2020 – 2021</div>
+                        <div class="tl-role">Intern – Web Dev</div>
+                        <div class="tl-place">Freelance Projects</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── PROJECTS ── -->
+        <section class="section" id="projects" aria-label="Projects">
+            <h2 class="section-heading">My <span>Projects</span></h2>
+            <div class="underline-bar"></div>
+            <div class="projects-grid">
+                <div class="proj-card">
+                    <div class="proj-icon">🛒</div>
+                    <div class="proj-title">E-Commerce Platform</div>
+                    <div class="proj-desc">Full-stack marketplace with real-time inventory, payments via Razorpay, and
+                        admin dashboard.</div>
+                    <div class="proj-tags"><span class="ptag">React</span><span class="ptag">Node.js</span><span
+                            class="ptag">MongoDB</span></div>
+                    <span class="proj-link">github.com/arjun/ecom →</span>
+                </div>
+                <div class="proj-card">
+                    <div class="proj-icon">📊</div>
+                    <div class="proj-title">Analytics Dashboard</div>
+                    <div class="proj-desc">Real-time data visualisation tool for business KPIs with websocket-powered
+                        live updates.</div>
+                    <div class="proj-tags"><span class="ptag">React</span><span class="ptag">D3.js</span><span
+                            class="ptag">AWS</span></div>
+                    <span class="proj-link">github.com/arjun/analytics →</span>
+                </div>
+                <div class="proj-card">
+                    <div class="proj-icon">🤖</div>
+                    <div class="proj-title">AI Chat Assistant</div>
+                    <div class="proj-desc">Conversational AI chatbot with context memory, multi-turn dialogue and voice
+                        input support.</div>
+                    <div class="proj-tags"><span class="ptag">Python</span><span class="ptag">FastAPI</span><span
+                            class="ptag">LLM</span></div>
+                    <span class="proj-link">github.com/arjun/aichat →</span>
+                </div>
+                <div class="proj-card">
+                    <div class="proj-icon">📱</div>
+                    <div class="proj-title">Task Manager App</div>
+                    <div class="proj-desc">Collaborative task management with drag-and-drop Kanban, team roles, and
+                        Slack integration.</div>
+                    <div class="proj-tags"><span class="ptag">Next.js</span><span class="ptag">Prisma</span><span
+                            class="ptag">Docker</span></div>
+                    <span class="proj-link">github.com/arjun/tasks →</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CONTACT ── -->
+        <section class="section" id="contact" aria-label="Contact">
+            <h2 class="section-heading">Get In <span>Touch</span></h2>
+            <div class="underline-bar"></div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's work together</h3>
+                    <div class="contact-row"><i class="ti ti-mail" aria-hidden="true"></i>
+                        <div><span class="contact-label">Email</span><span class="contact-val">arjun@example.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-row"><i class="ti ti-phone" aria-hidden="true"></i>
+                        <div><span class="contact-label">Phone</span><span class="contact-val">+91 98765 43210</span>
+                        </div>
+                    </div>
+                    <div class="contact-row"><i class="ti ti-map-pin" aria-hidden="true"></i>
+                        <div><span class="contact-label">Location</span><span class="contact-val">New Delhi,
+                                India</span></div>
+                    </div>
+                    <div class="contact-row"><i class="ti ti-clock" aria-hidden="true"></i>
+                        <div><span class="contact-label">Response time</span><span class="contact-val">Within 24
+                                hours</span></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="form-group"><label>Your Name</label><input type="text" placeholder="Rahul Sharma" />
+                    </div>
+                    <div class="form-group"><label>Email Address</label><input type="email"
+                            placeholder="rahul@example.com" /></div>
+                    <div class="form-group"><label>Subject</label><input type="text" placeholder="Project Inquiry" />
+                    </div>
+                    <div class="form-group"><label>Message</label><textarea
+                            placeholder="Bataiye, mujhe kya help chahiye..."></textarea></div>
+                    <button class="btn-primary" style="width:100%;">Send Message →</button>
+                    <p class="form-note">Your information will be kept private and never shared.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+
+</body>
+
+</html>
